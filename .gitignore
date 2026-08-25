@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+.qodo/
+
+# Cache do Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+data/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Logs and temporary files
+logs/
+temp/
+# OS-specific files
+.DS_Store
+Thumbs.db
