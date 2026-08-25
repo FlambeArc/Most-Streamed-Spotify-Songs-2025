@@ -127,34 +127,46 @@ Também é realizada uma validação após a exportação para garantir que o ar
 
 Resultado:
 
+```text
 Registros no Parquet: 730
 Registros esperados: 730
 Match: OK
-Como executar
+```
+
+---
+
+## Como executar
 
 Instale as dependências:
 
+```bash
 pip install pandas pyarrow streamlit
+```
 
 Depois execute o dashboard:
 
+```bash
 streamlit run app.py
-Aprendizados
+```
+
+---
+
+## Aprendizados
 
 Durante este projeto pratiquei conceitos importantes como:
 
-Construção de um pipeline ETL em lote;
-Manipulação de dados com Pandas;
-Limpeza e validação de dados;
-Identificação de valores nulos;
-Identificação e análise de duplicidades;
-Aplicação de regras de negócio;
-Criação de métricas derivadas;
-Uso do groupby e agg;
-Exportação e leitura de arquivos Parquet;
-Uso do PyArrow;
-Uso do Pathlib;
-Cache de dados com Streamlit;
-Construção de filtros interativos;
-Construção de dashboards com Streamlit;
-Criação de visualizações e tabelas para análise dos dados.
+- Construção de um pipeline ETL em lote;
+- Manipulação de dados com Pandas;
+- Limpeza e validação de dados;
+- Identificação de valores nulos;
+- Identificação e análise de duplicidades;
+- Aplicação de regras de negócio;
+- Criação de métricas derivadas;
+- Uso do `groupby` e `agg`;
+- Exportação e leitura de arquivos Parquet;
+- Uso do PyArrow;
+- Uso do Pathlib;
+- Cache de dados com Streamlit;
+- Construção de filtros interativos;
+- Construção de dashboards com Streamlit;
+- Criação de visualizações e tabelas para análise dos dados.
